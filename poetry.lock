@@ -1799,14 +1799,14 @@ cryptg = ["cryptg"]
 
 [[package]]
 name = "tomlkit"
-version = "0.13.3"
+version = "0.15.3"
 description = "Style preserving TOML library"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "tomlkit-0.13.3-py3-none-any.whl", hash = "sha256:c89c649d79ee40629a9fda55f8ace8c6a1b42deb912b2a8fd8d942ddadb606b0"},
-    {file = "tomlkit-0.13.3.tar.gz", hash = "sha256:430cf247ee57df2b94ee3fbe588e71d362a941ebb545dec29b53961d61add2a1"},
+    {file = "tomlkit-0.15.3-py3-none-any.whl", hash = "sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1"},
+    {file = "tomlkit-0.15.3.tar.gz", hash = "sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"},
 ]
 
 [[package]]
@@ -2018,4 +2018,4 @@ fast = ["cryptg"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "7849c6d7b65842de1c700a9e326c9981a6a589bc89095111cf74711965037576"
+content-hash = "644daec08c1fde98ef98dd6f5142b546a2855f6bbf185893676aa3bb64979c60"
